@@ -121,7 +121,7 @@ jobs:
           name: build_linux_light
           path: linux-light.tar
      - name: Build Linux AppImage
-        run: |
+       run: |
           bash ./_packaging/linux/appimage/build.sh ./jackbox_patcher/build/linux/x64/release/bundle ./JackboxUtility_Linux.AppImage
           mkdir -p ./_packaging/linux/appimage/out
           cp ./JackboxUtility_Linux.AppImage ./_packaging/linux/appimage/out/JackboxUtility
